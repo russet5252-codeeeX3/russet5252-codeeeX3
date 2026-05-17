@@ -1,16 +1,13 @@
-## Hi there 👋
+## обо мне :3
 
-<!--
-**russet5252-codeeeX3/russet5252-codeeeX3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Здарова, я - очередной программист на этом сайте >|3.
 
-Here are some ideas to get you started:
+## Навыки
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Из языков программирования я знаю Python, GDScript (совсем немного :_) и Turbo Pascal.
+
+Это всего 3 языка из 10, которые я хочу изучить. Конечно, весьма амбициозно, но я справлюсь с изучением! :_3
+
+
+
+
